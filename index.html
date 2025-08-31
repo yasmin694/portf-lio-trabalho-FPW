@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Yasmin Nascimento">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasmin Nascimento</title>
+    <style>
+        /* RESET E CONFIGURAÇÃO GERAL */
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: Arial, sans-serif;
+        }
+        html {
+          scroll-behavior: smooth;
+        }
+        body {
+          background-color: #271539;
+          color: #ffffff;
+        }
+        /* CABEÇALHO */
+        header {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 20px;
+          padding: 40px 20%;
+        }
+        .fotoperfil img {
+          width: 200px;
+          border-radius: 50%;
+          object-fit: cover;
+          box-shadow: 0 0 15px #271539;
+          animation: pulse 1s infinite alternate;
+        }
+        @keyframes pulse {
+          from { box-shadow: 0 0 15px #0a1787; }
+          to { box-shadow: 0 0 40px #7752ff; }
+        }
+        /* MENU */
+        nav {
+          top: 0;
+          width: 100%;
+          background-color: #271539;
+          display: flex;
+          justify-content:center;
+          padding: 15px 0;
+          z-index: 1000;
+        }
+        nav a {
+          color: #f4d1ff;
+          text-decoration: none;
+          margin: 0 15px;
+          font-weight: bold;
+          transition: color 0.3s;
+        }
+        nav a:hover {
+          color: #ffffff;
+        }
+        /* SEÇÕES */
+        section { 
+          scroll-margin-top: 70px;
+          padding: 40px 20px; 
+          text-align: center;
+        }
+        h1, h2 {
+          margin-bottom: 20px;
+          text-transform: uppercase;
+          text-align: left;
+          font-size: 40px;
+        }
+        p {
+          max-width: 600px;
+          margin: 20px;
+          text-align: left;
+        }
+        strong{
+          color: #f4d1ff;
+          font-size: 20px;
+        }
+        /* BOTÕES */
+        .botao, #enviar {
+          display: inline-block;
+          padding: 10px 20px;
+          margin: 20px 10px;
+          background-color: #f4d1ff;
+          color: #000;
+          border: none;
+          border-radius: 50px;
+          cursor: pointer;
+          text-decoration: none;
+          font-size: 16px;
+          transition: background-color 0.3s;
+        }
+        .botao:hover, #enviar:hover {
+          background-color: #ffffff;
+        }
+        /* LINKS DE PROJETOS */
+        .quiz a, .login a {
+          display: inline-block;
+          margin: 10px;
+          text-decoration: none;
+          color: #fff;
+          font-size: 18px;
+          font-weight: bold;
+          background: #7752ff;
+          padding: 12px 20px;
+          border-radius: 50px;
+          transition: 0.3s;
+          width: 50%;
+          text-align: left;
+        }
+        .quiz a:hover, .login a:hover {
+          background:#ffffff;
+          color: #000;
+        }
+        /* FORMULÁRIO */
+        fieldset {
+          border: none; /* removida a borda externa */
+          padding: 1rem;
+          border-radius: 20px;
+          margin-top: 20px;
+        }
+        legend {
+          color: #f4d1ff;
+          font-size: 18px;
+          font-weight: bold;
+        }
+        label {
+          font-size: 18px;
+          font-weight: bold;
+          display: block;
+          margin-top: 15px;
+          color: #f4d1ff;
+        }
+        input, textarea {
+          width: 90%;
+          padding: 10px;
+          margin-top: 5px;
+          border: 2px solid #f4d1ff;
+          border-radius: 5px;
+          background: transparent;
+          color: #fff;
+          font-size: 15px;
+          outline: none;
+        }
+        textarea {
+          resize: none;
+        }
+        /* LINKS DE CONTATO */
+        .WhatsApp, .instagram {
+          margin-top: 20px;
+        }
+        .WhatsApp a, .instagram a {
+          display: inline-block;
+          margin: 10px;
+          text-decoration: none;
+          color: #fff;
+          font-size: 18px;
+          font-weight: bold;
+          background: #7752ff;
+          padding: 12px 20px;
+          border-radius: 50px;
+          transition: 0.3s;
+        }
+        .WhatsApp a:hover { background: #79ea62; color: #000; }
+        .instagram a:hover { background: #ea87bc; color: #000; }
+        /* FOOTER */
+        footer {
+          padding: 20px;
+          font-size: 14px;
+          text-align: center;
+        }
+    </style>
+</head>
+<body>
+  <!-- Cabeçalho com foto e nome -->
+  <header>
+      <div class="fotoperfil">
+        <img src="https://i.postimg.cc/nrZM74W7/minha-foto-convertido-de-jpg-1.png" alt="Foto Yasmin">
+      </div>
+      <div>
+          <h1>Yasmin Nascimento</h1>
+          <p>Desenvolvedora em formação</p>
+      </div>
+  </header>    
+
+  <!-- Menu de navegação -->
+  <nav>
+    <a href="#formacao">Formação</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- Formação Acadêmica -->
+  <section id="formacao">
+    <h1>Formação Acadêmica</h1>
+    <p>
+      <strong>Graduação:</strong> Análise e Desenvolvimento de Sistemas – UNINTER (2024–2027)<br>
+      <strong>Curso:</strong> Design Gráfico – Gracom (2022)<br>
+      <strong>Ensino Médio:</strong> CEPMG Maria D. Abadia Gomes Meireles Shinohara<br>
+      <strong>Idiomas:</strong> Português (nativo), Inglês - Intermediário
+    </p>
+    <a href="#sobre" class="botao">Saber mais</a>
+  </section>
+
+  <!-- Sobre Mim -->
+  <section id="sobre">
+    <h2>Olá mundo,</h2>
+    <h2 style="color:#f4d1ff;">sou a Yasmin</h2>
+    <p>
+      Oi! Meu nome é Yasmin, tenho 19 anos e moro em Brasília. 
+      Sou estudante de Análise e Desenvolvimento de Sistemas e, desde pequena, 
+      sou apaixonada por tecnologia. 
+      Assistindo séries de ficção científica, descobri meu amor por esse universo. 
+      Hoje busco sempre me aprimorar e aprender algo novo a cada dia.
+    </p>
+    <a href="#contato" class="botao">Entrar em Contato</a>
+  </section>
+
+  <!-- Portfólio de Projetos -->
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="quiz">
+      <a href="https://yasmin694.github.io/teste-quiz/"> <strong>Projeto 1:</strong> Um quiz para testar meus conhecimentos </a>
+    </div>
+    <div class="login">
+      <a href="https://yasmin694.github.io/login/"> <strong>Projeto 2:</strong> Uma página de login </a>
+    </div>
+    <a href="#formacao" class="botao">Voltar</a>
+  </section>
+
+  <!-- Contato -->
+  <footer>
+    <section id="contato">
+      <h2>Contatos</h2>
+      <!-- Links de contato -->
+      <div class="WhatsApp">
+        <a href="https://wa.me/5561995065657?text=Ol%C3%A1%2C%20vi%20seu%20contato" target="_blank">Falar via WhatsApp</a>
+      </div>
+      <div class="instagram">
+        <a href="https://www.instagram.com/yasminnascimennto_/" target="_blank">Instagram</a>
+      </div>
+      <!-- Formulário -->
+      <form>
+        <fieldset>
+          <legend>Entre em contato</legend>
+          <label for="name">Nome:</label>
+          <input type="text" id="name" name="name" aria-label="Digite seu nome" autocomplete="name" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" aria-label="Digite seu e-mail" autocomplete="email" required>
+
+          <label for="comentarios">Mensagem:</label>
+          <textarea id="comentarios" name="comentarios" aria-label="Digite sua mensagem" placeholder="Digite sua mensagem" rows="6" required></textarea>
+          <br>
+          <button type="button" id="enviar">Enviar</button>
+        </fieldset>
+      </form>
+      <a href="#formacao" class="botao">Voltar</a>
+    </section>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Captura o clique no botão "Enviar" e mostra mensagem de sucesso
+    document.getElementById("enviar").addEventListener("click", function() {
+      alert("Mensagem enviada com sucesso! Obrigada pelo contato, 😊");
+    });
+  </script>
+</body>
+</html>
